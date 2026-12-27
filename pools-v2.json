@@ -1856,5 +1856,14 @@
     "addresses": [],
     "tags": ["2Miners"],
     "link": "https://2miners.com"
+  },
+  {
+    "id": 174,
+    "name": "PoolBTC",
+    "addresses": [
+      "bc1qupwg97kk3n9rdjcnmap57m0dz5tcyvg9hshcta"
+    ],
+    "tags": ["/minersme-btc/"],
+    "link": "https://poolbtc.io"
   }
 ]
